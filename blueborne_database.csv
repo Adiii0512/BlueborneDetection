@@ -1,0 +1,10 @@
+CVE,Platform,Component,Description
+CVE-2017-1000250,Linux,BlueZ,Information disclosure vulnerability
+CVE-2017-1000251,Linux,Linux Kernel,Bluetooth stack overflow vulnerability
+CVE-2017-0781,Android,Bluetooth,Remote code execution vulnerability
+CVE-2017-0782,Android,Bluetooth,Remote code execution vulnerability
+CVE-2017-0783,Android,Bluetooth,Logical flaw enabling man-in-the-middle attack
+CVE-2017-0785,Android,Bluetooth,Information disclosure vulnerability
+CVE-2017-8628,Windows,Bluetooth,Logical flaw enabling man-in-the-middle attack
+CVE-2017-14315,Apple,Low Energy Audio,Remote code execution vulnerability
+
